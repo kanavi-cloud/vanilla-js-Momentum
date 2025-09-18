@@ -1,0 +1,180 @@
+.hidden {
+    display: none;
+}
+
+img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0px;
+    top: 0px; 
+    right: 0px;
+    bottom: 0px;
+    z-index: -1;
+    opacity: 60%;
+}
+
+#greeting {
+    position:absolute;
+    font-family: 'Rowdies', cursive;
+    font-size: 48px;
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6); /* 텍스트 그림자 추가 */
+    margin-top: 20px;
+    bottom:50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+}
+
+/* 로그인 입력박스와 To-do 입력박스를 같은 스타일로 */
+#login-form input, #todo-form input {
+    background-color: transparent; /* 투명한 배경 */
+    border: 2px solid rgba(255, 255, 255, 0.5); /* 하얀색 경계선 */
+    color: white; /* 글자 색 흰색 */
+    padding: 8px 15px; /* 여백 */
+    border-radius: 5px; /* 둥근 테두리 */
+    width: 100%; /* 100% 너비 */
+    font-size: 16px; /* 폰트 크기 */
+    max-width: 400px; /* 최대 너비 제한 */
+    margin: 0 auto 10px auto; /* 중앙 정렬, 아래에 여백 추가 */
+}
+#todo-form input {
+    margin-bottom:2px;
+}
+
+/* 로그인 폼을 감싸는 박스 스타일 */
+#login-form {
+    position: absolute;
+    text-align: center;
+    width: 500px;
+    margin: 0 auto 20px auto;
+    bottom:45%;
+    left:50%;
+    transform: translate(-50%, -45%);
+    padding: 15px;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* To-do 리스트와 버튼을 감쌀 박스 스타일 */
+#todo-form {
+    text-align: center;
+    padding: 12px;
+    margin-bottom:3px;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+    /* 화면 우측 하단에 고정 */
+    position: fixed;
+    bottom: 25px; /* 조금 내림 */
+    right: 30px;  /* 조금 왼쪽으로 이동 */
+    width: 450px; /* 배경을 더 넓혀줌 */
+    box-sizing: border-box; /* padding을 너비에 포함시킴 */
+    z-index: 10; /* 다른 요소보다 위에 위치하게 함 */
+    padding-right: 47px; /* 오른쪽 여백 추가 */
+    padding-top:14px;
+}
+
+/* 원래 To-do 리스트 스타일 */
+#todo-list {
+    list-style: none; /* 기본 리스트 스타일 제거 */
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    width: 250px;
+    padding: 0;
+    margin: 0;
+
+    /* 화면 우측 하단에 고정 */
+    position: fixed;
+    bottom: 105px; /* 폼과 리스트 간의 간격 */
+    right: 35px; /* right 값을 더 많이 변경 */
+}
+
+/* 개별 항목 스타일 */
+#todo-list li {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3); /* 항목 구분선 */
+    color: white; /* 흰색 글자 */
+}
+#todo-list li span {
+    flex-grow: 1; /* 텍스트를 중앙에 정렬 */
+    text-align: center; /* 텍스트 중앙 정렬 */
+}
+
+/* 버튼 스타일 */
+#todo-list button {
+    background-color: transparent; /* 투명한 배경 */
+    border: none; /* 경계선 제거 */
+    color: white; /* 흰색 이모티콘 */
+    font-size: 20px; /* 이모티콘 크기 */
+    cursor: pointer; /* 손가락 모양 커서 */
+}
+
+/* 버튼 호버 시 색상 변경 */
+#todo-list button:hover {
+    color: #ff0000; /* 이모티콘 색상 빨간색으로 */
+}
+
+/* quote 스타일 */
+#quote {
+    font-family: 'Rowdies', cursive;
+    font-size: 12px; /* 24px → 12px */
+    font-style: italic;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 10px; /* 20px → 10px */
+    margin: 0 auto;
+    max-width: 300px; /* 600px → 300px */
+    border-radius: 6px; /* 12px → 6px */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3); /* 0 4px 8px → 0 2px 4px */
+    text-align: center;
+    position: fixed;
+    left: 50%;
+    bottom: 10px; /* 20px → 10px */
+    transform: translateX(-50%);
+}
+/* 시간 표시 스타일 */
+#clock {
+    position: absolute;
+    font-family: 'Rowdies', cursive;
+    font-size: 72px;
+    color: white;
+    text-shadow: 6px 6px 24px rgba(0, 0, 0, 0.6); /* 텍스트 그림자 추가 */
+    top: calc(50% - 96px);  /* 50%에서 시계의 반 높이 (48px / 2 = 24px) 빼기 */
+    left: 38.85%; /* 50%에서 시계의 반 너비 (192px / 2 = 96px) 빼기 */
+    z-index: 100; /* 다른 요소들 위에 표시되게 함 */
+}
+#weather {
+    font-family: 'Rowdies', cursive;
+    font-size: 18px; /* 날씨 텍스트 크기 */
+    color: white; /* 텍스트 색을 흰색으로 */
+    background-color: rgba(0, 0, 0, 0.5); /* 배경을 반투명 검정으로 */
+    padding: 10px 15px; /* 패딩을 더하여 여유 공간 제공 */
+    border-radius: 10px; /* 둥근 모서리 */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* 그림자 추가 */
+    position: absolute; /* 위치를 절대값으로 */
+    top: 20px; /* 화면 상단에서 조금 떨어지도록 */
+    right: 20px; /* 화면 우측에서 조금 떨어지도록 */
+    z-index: 10; /* 다른 요소들보다 위에 표시되게 */
+    width: auto; /* 너비 자동 */
+    display: flex; /* 내용 정렬을 위한 flexbox 사용 */
+    justify-content: center; /* 중앙 정렬 */
+    align-items: center; /* 수직 중앙 정렬 */
+}
+
+/* 날씨 텍스트와 도시 이름을 구분 */
+#weather span:first-child {
+    margin-right: 10px; /* 날씨 상태와 도시 이름 사이에 여백 추가 */
+    font-weight: bold; /* 날씨 상태는 굵게 */
+}
+
+#weather span:last-child {
+    font-style: italic; /* 도시 이름을 기울여서 스타일 추가 */
+}
