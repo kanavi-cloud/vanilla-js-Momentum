@@ -20,12 +20,12 @@ Momentum은 바닐라 자바스크립트로 만든 개인 프로젝트로,
 ---
 
 ## 📂 폴더 구조
-vanilla-js-Momentum/
-├─ css/ # 스타일 파일
-├─ js/ # 자바스크립트 파일
-├─ img/ # 이미지 파일
-├─ index.html # 메인 페이지
-└─ Momentum 실행 영상
+- vanilla-js-Momentum/
+  - css/ (스타일 파일)
+  - js/ (자바스크립트 파일)
+  - img/ (이미지 파일)
+  - index.html (메인 페이지)
+  - Momentum 실행 영상
 
 ---
 
